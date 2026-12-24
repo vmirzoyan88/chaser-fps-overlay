@@ -64,6 +64,4 @@ To publish a new version, change the number in `VERSION`. GitHub builds it and p
 
 The look is inspired by the F9 performance overlay in VODKA. Chaser is a separate project with its own code, and is not affiliated with or endorsed by VODKA.
 
-Built with help from Claude.
-
 Chaser is released under the [MIT License](LICENSE). It includes outlines from the Archivo Black and Roboto fonts, which stay under the SIL Open Font License. See [licenses](licenses).
